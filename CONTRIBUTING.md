@@ -30,13 +30,13 @@ accepted.
 
 There are many ways to help beyond writing code:
 
-- **Report bugs** — open an issue with a clear reproduction case
-- **Test on different distros** — Zertana is primarily tested on Fedora;
+- **Report bugs**: open an issue with a clear reproduction case
+- **Test on different distros**: Zertana is primarily tested on Fedora;
   reports from Ubuntu, Arch, and others are very welcome
-- **Improve documentation** — fix typos, clarify steps, add examples
-- **Add VulnHub machine compatibility notes** — some machines behave oddly
+- **Improve documentation**: fix typos, clarify steps, add examples
+- **Add VulnHub machine compatibility notes**: some machines behave oddly
   under KVM; document known quirks
-- **Implement roadmap features** — see the roadmap in the README
+- **Implement roadmap features**: see the roadmap in the README
 
 ---
 
@@ -52,7 +52,7 @@ There are many ways to help beyond writing code:
 ### Clone and install in editable mode
 
 ```bash
-git clone https://github.com/t3rtz4/zertana.git
+git clone https://github.com/chamharoush/zertana.git
 cd zertana
 python -m venv .venv
 source .venv/bin/activate
@@ -93,10 +93,10 @@ bloating an existing one.
    git checkout -b feat/feature-name
    ```
 
-2. **Make your changes** — keep commits focused and atomic. One logical change
+2. **Make your changes**: keep commits focused and atomic. One logical change
    per commit.
 
-3. **Test manually** — Zertana doesn't have automated tests yet (contributions
+3. **Test manually**: Zertana doesn't have automated tests yet (contributions
    welcome). At minimum, run through the affected scenario end to end:
    - Target only
    - Attack box only
@@ -124,8 +124,8 @@ Please open a GitHub Issue and include:
 
 - **Your distro and version** (e.g. Fedora 41)
 - **Python version** (`python --version`)
-- **Full error output** — paste the complete traceback
-- **Steps to reproduce** — be specific about which scenario you were running
+- **Full error output**: paste the complete traceback
+- **Steps to reproduce**: be specific about which scenario you were running
 - **VulnHub machine name** if the bug is target specific
 
 ---
@@ -149,7 +149,7 @@ Zertana follows these conventions:
 **Python:**
 - Type hints on all function signatures
 - Private helpers prefixed with `_`
-- `Rich` for all console output — no bare `print()`
+- `Rich` for all console output, no bare `print()`
 - Subprocess calls always use `check=True` and `timeout`
 - Secrets and credentials never hardcoded beyond the known Kali defaults
 
@@ -159,11 +159,11 @@ Zertana follows these conventions:
 - Files: `snake_case.py`
 
 **Console output style:**
-- `[cyan]` — in-progress actions
-- `[green]` — success
-- `[yellow]` — warnings / non-fatal notices
-- `[red]` — errors / failures
-- `[dim]` — cleanup / verbose detail
+- `[cyan]`  : in-progress actions
+- `[green]` : success
+- `[yellow]`: warnings / non-fatal notices
+- `[red]`   : errors / failures
+- `[dim]`   : cleanup / verbose detail
 
 Keeping the output consistent makes the UX feel cohesive across all modules.
 
